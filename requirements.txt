@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+chromadb
+langchain
+python-dotenv
+tiktoken
+regex
+requests
+sentence_transformers

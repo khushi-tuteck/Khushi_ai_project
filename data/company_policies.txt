@@ -1,0 +1,4 @@
+Our company policy prohibits sharing customer data with third parties.
+Employees must use strong passwords and enable MFA.
+Data should be deleted after 180 days of inactivity.
+
